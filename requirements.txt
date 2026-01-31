@@ -1,0 +1,12 @@
+pandas==2.2.0
+ollama
+jupyter
+matplotlib
+seaborn
+openpyxl
+pypdf
+streamlit
+plotly
+watchdog
+google-auth-oauthlib
+google-api-python-client

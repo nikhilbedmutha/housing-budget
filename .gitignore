@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Project Specific - Data & Secrets
+data/
+credentials.json
+token.json
+users.json
+requests.json
+*.xlsx
+Bedmutha Household monthly Budget.xlsx
